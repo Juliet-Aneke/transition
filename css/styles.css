@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btn1 {
+    border: 1px solid black;
+    background-color: blue;
+    color: white;
+    padding: 0.6rem 3rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 1rem;
+    transform: skew(-30deg);
+
+}
+.btn1:hover {
+    background-color:gold;
+    color: black;
+    transform: rotate(10deg);
+}
+
+
+
+
+.btn2 {
+    border:1px solid black;
+    background-color:red;
+    color: white;
+    font-size: 1rem;
+    padding: 0.6rem 3rem;
+    cursor: pointer;
+    animation:fade-in 2s ease-in-out 3s infinite;
+    transition: all 0.9s ease;
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30%;
+    
+}
+
+.btn2:hover:hover {
+    background-color:green;
+    color: black;
+}
+
+@keyframes fade-in{
+    from{
+        opacity:0.1 ; transform: translateY(2rem);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0) translatex(5rem);
+    }
+}
+
+
+/*
+-square
+
+background to gold and fade in
+1 change to circle and bg to red
+2 make bounce
+3 move horizontal
+4 make square and rotate 360%
+background to brown
+*/
+
+.effect{
+    width: 10rem;
+    height: 10rem;
+    background-color:gold;
+    margin: 150px auto;
+    animation: effect 2s ease-in-out 3s infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+@keyframes effect{
+    0%{
+        background-color:gold;
+        opacity:0.3;
+    }
+    
+    10%, 25%{
+        border-radius: 50%;
+        background-color: red;
+
+    }
+    35%{
+        transform: translateY(-3rem)
+
+        
+    }
+    40%{
+        transform: translateY(0)  translateX(-10rem) ;
+    }
+    70%{
+        border-radius:0;
+        transform: rotate(360deg);
+    }
+    100%{
+        background-color: blueviolet;
+    }
+
+
+}
+.scroll{
+    background-color: blue;
+    color: white; 
+    text-decoration: none;
+    font-size: 10px;
+    display: inline-block;
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right: 1rem;
+    border-radius: 100%;
+    text-transform:uppercase ;
+    animation: bounce 3s ease-in-out 1s infinite;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+@keyframes bounce {
+0%{ transform: translateY(0);
+
+}
+50%{
+    transform: translatex(2rem);
+}
+
+25%{
+    transform: translateY(2rem);
+
+}
+100%{
+    transform: translateY(0);
+}
+    
+}
+
+/*0 default: square will be at the center of the page.
+1 square should go up
+2 it should come down
+3 it should become a circle and come to the middle of the web page. circle should be blue
+4 circle should go left
+5 circle shoud go right*/
+
+
+.test{
+    width: 10rem;
+    height: 10rem;
+    background-color: palevioletred;
+    margin: 1rem;
+    animation: sharp-effect 2s ease-in-out 1s infinite;
+    border-radius: 10%;
+    display: flex;
+    margin: 50px auto;
+}
+
+@keyframes sharp-effect{
+    0%{
+        opacity: 0.1;
+    }
+    
+    10%{
+        opacity: 0.3;
+        transform: translateY(2rem);
+        border-radius: 50%;
+       background-color: gold;
+        
+    }
+
+    20%{
+        opacity: 0.5;
+        transform: translateY(0) translateX(8rem);
+        background-color: green;
+    }
+
+    40%{
+        opacity: 0.6;
+        background-color:blue;
+        border-radius: 100%;
+
+    }
+    
+    60%{
+        transform: translateX(-10rem);
+    }
+
+    80%{rotate: 360deg;
+    
+    }
+    100%{
+        transform:translateX(0) ;
+    }
+
+}
+
+
